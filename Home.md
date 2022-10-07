@@ -1,5 +1,5 @@
-_**# Bom Día**_
-<p> odio mi vida :) ☠️ 
-<p> alaverga
+<h1> Bom Día </h1>
+<p> <h2> odio mi vida :) ☠️<h2> </p>
+<p> dios no a abandonado 😎 </p>
 <hr>
-<p> <h1>🐒 </h1>
+<p> <h1>🐒 </h1> </p>
