@@ -5,4 +5,4 @@
 
 # 🐒 
 
-![durant piola](https://img.pokemondb.net/sprites/x-y/normal/durant.png)
+![durant piola](https://www.pkparaiso.com/imagenes/espada_escudo/sprites/animados-gigante/durant.gif)
