@@ -3,4 +3,4 @@
 <p> dios no a abandonado 😎 </p>
 <hr>
 <p> <h1>🐒 </h1> </p>
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpokemondb.net%2Fsprites%2Fdurant&psig=AOvVaw218QUnB1O0Tr4bFFEc261-&ust=1665227154772000&source=images&cd=vfe&ved=0CAkQjRxqFwoTCJib7M78zfoCFQAAAAAdAAAAABAD)
+![](https://img.pokemondb.net/sprites/sword-shield/normal/durant.png)
