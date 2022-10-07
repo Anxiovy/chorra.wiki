@@ -5,4 +5,4 @@
 
 # 🐒 
 
-![durant piola](https://img.pokemondb.net/sprites/sword-shield/normal/durant.png)
+![durant piola](https://img.pokemondb.net/sprites/x-y/normal/durant.png)
