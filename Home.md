@@ -1,6 +1,7 @@
-<h1> Bom Día </h1>
-<p> <h2> odio mi vida :) ☠️<h2> </p>
+#  Bom Día 
+<p> ## odio mi vida :) ☠️ </p>
 <p> dios no a abandonado 😎 </p>
 <hr>
-<p> <h1>🐒 </h1> </p>
+<p> # 🐒 </p>
+
 ![durant piola](https://img.pokemondb.net/sprites/sword-shield/normal/durant.png)
